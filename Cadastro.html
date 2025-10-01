@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt_br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro</title>
+     <link rel="stylesheet" href="Index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header></header>
+    <main>
+        <h3>Nome Completo</h3>
+        <input type="text" id = idnome nome = nome placeholder="Digite aqui seu nome">
+        <h3>Nick</h3>
+        <p id ="paragrafo">Será seu login</p>
+        <input type="text" name="nick" id="idnick" placeholder="Digite aqui seu nick"> 
+        
+        <h3>Email</h3>
+        <input type="email" name="email" id="idemail" placeholder="Digite aqui seu email">
+        <h3>Gênero</h3>
+        <select name="Genero" id="idgenero" aria-placeholder="Gênero">
+            <option value=""disable select></option>
+            <option value="Homem">Homem</option>
+            <option value="Mulher">Mulher</option>
+            <option value="Neutro">Neutro</option>
+            <option value="Outro...">Outro...</option>
+            
+        </select>
+        <h3>Data de nascimento</h3>
+        <input type="Date" id="iddata" nome="data">
+        
+        <h3>Senha</h3>
+        <input type="password" name="senha" id="idsenha" placeholder="Crie sua senha">
+        <h3>Repita a senha</h3>
+        <input type="password" name="repsenha" id="idrepsenha" placeholder="Repita sua senha">
+        <button onclick="coletadadoscadastro()">Cadastrar</button>
+        <p id = "mensagem" ></p>
+    </main>
+    <footer>
+        
+    </footer>
+    <script src = "script.js"></script>
+</body>
+</html>
